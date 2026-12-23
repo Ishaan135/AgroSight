@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+data/
+*.zip
+vari_heatmap.png
+models/agrosight_new.keras
